@@ -4,7 +4,13 @@
     "artist": "Afzal Azad",
     "date": "2026-12-26",
     "tracks": 5,
-    "links": {}
+    "links": {
+      "Spotify": "https://open.spotify.com/album/6H7fciZvNVZEB0eDZDHxfs",
+      "Apple Music": "https://music.apple.com/in/album/yaad-ep/6849631966",
+      "YouTube Music": "https://music.youtube.com/browse/MPREb_eT7X20Hvf2t",
+      "Amazon Music": "https://music.amazon.in/albums/B0HWYYWQFV",
+      "JioSaavn": "https://www.jiosaavn.com/album/yaad/h4nXQtAFgbw_"
+    }
   },
   "christmas-2026": {
     "title": "CHRISTMAS 2026",
