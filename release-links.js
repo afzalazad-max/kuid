@@ -8,6 +8,7 @@
     'JioSaavn': /^(?:www\.)?jiosaavn\.com\/album\/.+/,
     'Deezer': /^(?:www\.)?deezer\.com\/(?:[a-z]{2}\/)?album\/\d+\/?$/,
     'TIDAL': /^(?:listen\.|www\.)?tidal\.com\/(?:browse\/)?album\/\d+\/?$/,
+    'FLO': /^www\.music-flo\.com\/detail\/album\/\d+\/albumtrack$/,
     'Gaana': /^gaana\.com\/album\/.+/,
     'Anghami': /^play\.anghami\.com\/album\/\d+/,
     'Qobuz': /^(?:www|open|play)\.qobuz\.com\/(?:[^/]+\/)?album\/.+/,
