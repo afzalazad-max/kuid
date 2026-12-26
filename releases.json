@@ -20,6 +20,11 @@
     "artist": "Afzal Azad",
     "date": "2026-12-27",
     "tracks": 4,
-    "links": {}
+    "links": {
+      "Spotify": "https://open.spotify.com/album/65CKZTOuUQUvwqojUqt6Tn",
+      "YouTube Music": "https://music.youtube.com/browse/MPREb_1lJ8c4EOeyE",
+      "Amazon Music": "https://music.amazon.in/albums/B0HWZ31S3Y",
+      "Deezer": "https://www.deezer.com/album/1173829972"
+    }
   }
 }
